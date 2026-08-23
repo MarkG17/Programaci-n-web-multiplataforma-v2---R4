@@ -1,0 +1,17 @@
+<div class="contenedor-formulario">
+    <h2>Registro al Evento</h2>
+
+    <form [formGroup]="registroForm" (ngSubmit)="guardar()">
+        <label>Correo Electrónico:</label>
+        <input type="email" formControlName="email" placeholder="ejemplo@correo.com">
+
+        <label>Contraseña (Mín. 8 caracteres):</label>
+        <input type="password" formControlName="password">
+
+        <label>Fecha del Evento:</label>
+        <input type="date" formControlName="fecha">
+
+        <!-- El botón se desactiva si el formulario tiene errores -->
+        <button type="submit" [disabled]="registroForm.invalid">Registrarse</button>
+    </form>
+</div>
